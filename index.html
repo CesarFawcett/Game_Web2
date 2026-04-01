@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dino Evolution AI</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>Dino Evolution</h1>
+            <p>Genetic Algorithm playing Dino</p>
+        </header>
+
+        <main>
+            <div class="game-container">
+                <canvas id="gameCanvas"></canvas>
+                <div id="stats">
+                    <div class="stat-item">Generation: <span id="generationCount">1</span></div>
+                    <div class="stat-item">Alive: <span id="aliveCount">0</span></div>
+                    <div class="stat-item">Best Fitness: <span id="bestFitness">0</span></div>
+                </div>
+            </div>
+
+            <aside class="brain-container">
+                <h2>Neural Network Brain</h2>
+                <div class="network-vis">
+                    <canvas id="brainCanvas"></canvas>
+                </div>
+                <div class="controls">
+                    <button id="restartBtn">Force Next Gen</button>
+                    <div class="btn-row">
+                        <button id="saveBtn">Save Best Dino</button>
+                        <button id="loadBtn">Load Saved Dino</button>
+                    </div>
+                    <div class="slider-group">
+                        <label for="speedSlider">Simulation Speed: <span id="speedVal">1x</span></label>
+                        <input type="range" id="speedSlider" min="1" max="100" value="1">
+                    </div>
+                </div>
+            </aside>
+        </main>
+        
+        <footer>
+            <p>Developed with Neural Evolution by CesarFawcett</p>
+        </footer>
+    </div>
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
